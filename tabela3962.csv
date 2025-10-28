@@ -1,0 +1,51 @@
+﻿"Tabela 3962 - Pessoas de 10 a 17 anos de idade, ocupadas na semana de referência e Percentual de pessoas de 10 a 17 anos de idade, ocupadas na semana de referência, distribuído pelos grupos de horas habitualmente trabalhadas por semana no trabalho principal, por grupos de idade e grupos de horas habitualmente trabalhadas por semana no trabalho principal"
+"Variável - Pessoas de 10 a 17 anos de idade, ocupadas na semana de referência (Pessoas)"
+"Região Metropolitana e Subdivisão até 2020, Unidade da Federação e Região Metropolitana até 2020";"Grupos de horas habitualmente trabalhadas por semana no trabalho principal";"Ano x Grupo de idade"
+"Região Metropolitana e Subdivisão até 2020, Unidade da Federação e Região Metropolitana até 2020";"Grupos de horas habitualmente trabalhadas por semana no trabalho principal";"2010"
+"Região Metropolitana e Subdivisão até 2020, Unidade da Federação e Região Metropolitana até 2020";"Grupos de horas habitualmente trabalhadas por semana no trabalho principal";"Total";"10 a 13 anos";"14 ou 15 anos"
+"Rio de Janeiro";"Total";"138701";"24444";"33084"
+"Rio de Janeiro";"Até 14 horas";"38084";"12099";"10654"
+"Rio de Janeiro";"15 a 39 horas";"44638";"6129";"11573"
+"Rio de Janeiro (RJ)";"Total";"92327";"17152";"21032"
+"Rio de Janeiro (RJ)";"Até 14 horas";"27326";"8829";"7290"
+"Rio de Janeiro (RJ)";"15 a 39 horas";"27724";"3793";"6550"
+"Rio de Janeiro - Rio de Janeiro (RJ)";"Total";"92327";"17152";"21032"
+"Rio de Janeiro - Rio de Janeiro (RJ)";"Até 14 horas";"27326";"8829";"7290"
+"Rio de Janeiro - Rio de Janeiro (RJ)";"15 a 39 horas";"27724";"3793";"6550"
+"Fonte: IBGE - Censo Demográfico"
+
+"Tabela 3962 - Pessoas de 10 a 17 anos de idade, ocupadas na semana de referência e Percentual de pessoas de 10 a 17 anos de idade, ocupadas na semana de referência, distribuído pelos grupos de horas habitualmente trabalhadas por semana no trabalho principal, por grupos de idade e grupos de horas habitualmente trabalhadas por semana no trabalho principal"
+"Variável - Percentual de pessoas de 10 a 17 anos de idade, ocupadas na semana de referência, distribuído pelos grupos de horas habitualmente trabalhadas por semana no trabalho principal (%)"
+"Região Metropolitana e Subdivisão até 2020, Unidade da Federação e Região Metropolitana até 2020";"Grupos de horas habitualmente trabalhadas por semana no trabalho principal";"Ano x Grupo de idade"
+"Região Metropolitana e Subdivisão até 2020, Unidade da Federação e Região Metropolitana até 2020";"Grupos de horas habitualmente trabalhadas por semana no trabalho principal";"2010"
+"Região Metropolitana e Subdivisão até 2020, Unidade da Federação e Região Metropolitana até 2020";"Grupos de horas habitualmente trabalhadas por semana no trabalho principal";"Total";"10 a 13 anos";"14 ou 15 anos"
+"Rio de Janeiro";"Total";"100,0";"100,0";"100,0"
+"Rio de Janeiro";"Até 14 horas";"27,5";"49,5";"32,2"
+"Rio de Janeiro";"15 a 39 horas";"32,2";"25,1";"35,0"
+"Rio de Janeiro (RJ)";"Total";"100,0";"100,0";"100,0"
+"Rio de Janeiro (RJ)";"Até 14 horas";"29,6";"51,5";"34,7"
+"Rio de Janeiro (RJ)";"15 a 39 horas";"30,0";"22,1";"31,1"
+"Rio de Janeiro - Rio de Janeiro (RJ)";"Total";"100,0";"100,0";"100,0"
+"Rio de Janeiro - Rio de Janeiro (RJ)";"Até 14 horas";"29,6";"51,5";"34,7"
+"Rio de Janeiro - Rio de Janeiro (RJ)";"15 a 39 horas";"30,0";"22,1";"31,1"
+"Fonte: IBGE - Censo Demográfico"
+
+"Notas"
+"1 - Dados da Amostra."
+""
+"Legenda"
+"Símbolo";"Significado"
+"-";"Zero absoluto, não resultante de um cálculo ou arredondamento.
+Ex: Em determinado município não existem pessoas de 14 anos de idade sem instrução."
+"0";"Zero resultante de um cálculo ou arredondamento.
+Ex: A inflação do feijão em determinada Região Metropolitana foi 0.
+Determinado município produziu 400 kg de sementes de girassol e os dados da tabela são expressos em toneladas."
+"X";"Valor inibido para não identificar o informante.
+Ex: Determinado município só possui uma empresa produtora de cimento, logo o valor de sua produção deve ser inibido."
+"..";"Valor não se aplica.
+Ex: Não se pode obter o total da produção agrícola em determinado município quando os produtos agrícolas são contabilizados com unidades de medida distintas."
+"...";"Valor não disponível.
+Ex: A produção de feijão em determinado município não foi pesquisada ou determinado município não existia no ano da pesquisa."
+"A a Z
+(exceto X)";"Significa uma faixa de valores. Varia em função da tabela (se for o caso).
+Ex: O nível de precisão da produção estimada de combustíveis está na faixa A (95 a 100%)"
